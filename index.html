@@ -1,97 +1,158 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VIKRAM JALAN</title>
+    <!-- Meta Pixel Code -->
+    <script>
+        ! function(f, b, e, v, n, t, s) {
+            if (f.fbq) return;
+            n = f.fbq = function() {
+                n.callMethod ?
+                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n;
+            n.push = n;
+            n.loaded = !0;
+            n.version = '2.0';
+            n.queue = [];
+            t = b.createElement(e);
+            t.async = !0;
+            t.src = v;
+            s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '1395043968928879');
+        fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1395043968928879&ev=PageView&noscript=1"
+/></noscript>
+    <!-- End Meta Pixel Code -->
 
-<script src="https://cdn.tailwindcss.com"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIKRAM JALAN Official 2025</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s){
-if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}
-(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
+    <style>
+        @keyframes btnAnimation {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
 
-fbq('init', '892947739651696');
-fbq('track', 'PageView');
-</script>
+        .tetegrambtn {
+            background-size: 300% 300%;
+            animation: btnAnimation 2s ease infinite;
+            transition: transform 0.3s ease;
+        }
 
-<noscript>
-<img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=892947739651696&ev=PageView&noscript=1"/>
-</noscript>
-<!-- End Meta Pixel Code -->
+        .hurry {
+            animation: hurry 1s linear infinite forwards;
+        }
 
+        @keyframes hurry {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .tetegrambtn:hover {
+            transform: scale(1.2);
+        }
+
+        .overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.8), rgba(0,0,0,0.6));
+        }
+
+        .neon-text {
+            color: #fff200;
+            font-weight: bold;
+            font-size: 2rem;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .dubai-glow {
+            color: #ffb300;
+        }
+    </style>
 </head>
 
-<body class="bg-white min-h-screen flex items-center justify-center p-4">
+<body class="bg-gray-900 font-sans antialiased">
 
-<div class="w-full max-w-sm text-center">
+<div class="relative h-screen flex items-center justify-center bg-cover bg-center bg-fixed"
+     style="background-image: url('https://raw.githubusercontent.com/h38331627-cloud/JEET-RANA/refs/heads/main/JEETRANAIMAGE.jpg');">
 
-<img src="https://github.com/BkAdAgency/Telugufantasy/blob/main/teluguimg.jpg?raw=true"
-class="w-24 h-24 rounded-full mx-auto mb-4 shadow-md" alt="Profile">
+    <div class="overlay"></div>
 
-<h1 class="text-2xl font-bold mb-2">VIKRAM JALAN</h1>
+    <div class="relative text-center text-white max-w-2xl px-6 z-10">
 
-<p class="text-green-600 text-sm font-semibold mb-3">
-🔥 <span id="memberCount">100,000</span> Active Members
-</p>
+        <h1 class="neon-text">
+            VIKRAM JALAN <span class="dubai-glow">(2025)</span>
+        </h1>
 
-<button onclick="trackAndRedirect()" 
-class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 rounded-xl shadow-lg transition active:scale-95 mb-4">
-JOIN TELEGRAM NOW
-</button>
+        <img src="https://raw.githubusercontent.com/h38331627-cloud/JEET-RANA/refs/heads/main/JEETRANAIMAGE.jpg"
+             alt="Vikram Jalan Profile"
+             class="mx-auto w-24 h-24 rounded-full mt-3 border-4 border-blue-800 shadow-lg object-cover">
 
-<p class="text-gray-600 text-sm mb-5">
-Daily exclusive fantasy updates. Limited access.
-</p>
+        <div class="grid place-items-center">
+            <p class="flex place-items-center gap-2 text-xl">
+                <strong class="text-white hurry" style="text-shadow: 1px 0px rgb(10, 122, 83);">Join Now</strong>
+                <strong id="countdown" class="text-3xl text-yellow-400"></strong>
+                <strong class="text-white" style="text-shadow: 1px 0px rgb(10, 122, 83);">Seconds Left</strong>
+            </p>
+        </div>
 
-<p class="text-[11px] text-gray-400 mt-4">
-Instant access • Free to join
-</p>
+        <div class="my-4">
+            <span class="text-4xl text-red-600 font-bold" style="text-shadow: 1px 1px white;">Top</span>
+            <span class="bg-gray-600 px-4 py-2 rounded">Accuracy</span>
+        </div>
 
-<p class="text-[11px] text-gray-500 mt-6">
-CONTACT FOR ADVERTISEMENT - 
-<a href="https://t.me/BkAdAgency4" target="_blank" class="text-blue-600 font-semibold">
-@BkAdAgency4
-</a>
-</p>
+        <p class="text-sm font-semibold mt-2">
+            Join Karo Enjoy Daily Cricket Prediction 👇
+        </p>
 
+        <!-- Telegram Button -->
+        <div class="my-10 w-full grid place-items-center">
+            <a href="https://t.me/+B84Y1PQZEtFkZjY1">
+                <button
+                    class="tetegrambtn px-4 py-4 rounded-lg text-sm flex gap-2 place-items-center font-bold text-white shadow-md border-b-4 border-red-500"
+                    style="background-color: rgb(4, 251, 255);">
+
+                    <strong class="uppercase text-red-600" style="text-shadow: 1px 1px white;">
+                        JOIN VIKRAM JALAN TELEGRAM CHANNEL
+                    </strong>
+                </button>
+            </a>
+        </div>
+
+        <p class="text-sm uppercase font-semibold">
+            💸 VIKRAM JALAN <br>
+            cricket tipping KI duniya kA KING 👑
+        </p>
+
+        <p class="text-xs mt-4 text-gray-400">
+            This channel is for informational purposes only. We are not responsible for financial loss.
+        </p>
+
+    </div>
 </div>
 
 <script>
+    let timeLeft = 30;
+    const countdownElement = document.getElementById('countdown');
 
-function trackAndRedirect() {
+    const countdownTimer = setInterval(() => {
+        countdownElement.textContent = timeLeft;
+        timeLeft -= 1;
 
-  fbq('track', 'Lead', {
-    content_name: 'Telegram Join Button',
-    value: 1,
-    currency: 'INR'
-  });
-
-  setTimeout(function(){
-    window.location.href = "https://t.me/+B84Y1PQZEtFkZjY1";
-  }, 800);
-}
-
-let count = 100000;
-const counter = document.getElementById("memberCount");
-
-function updateCounter() {
-  const change = Math.floor(Math.random() * 3) + 1;
-  count += change;
-  counter.innerText = count.toLocaleString();
-}
-
-setInterval(updateCounter, 3000);
-
+        if (timeLeft < 0) {
+            clearInterval(countdownTimer);
+            countdownElement.textContent = "0";
+        }
+    }, 1000);
 </script>
 
 </body>
